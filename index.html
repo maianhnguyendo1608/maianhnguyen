@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mai Anh Nguyen · UX Design Portfolio</title>
+<meta name="claude:search" content="A colourful, playful UX design portfolio website with draggable stickers, project cards and interactive case studies. Personal portfolio site with tabs, step-by-step walkthroughs and a contact section.">
+<meta name="description" content="UX designer in The Hague, focused on UX research and prototyping. Open to UX design internships.">
+<meta property="og:title" content="Mai Anh Nguyen · UX Design Portfolio">
+<meta property="og:description" content="UX designer in The Hague, focused on UX research and prototyping. Open to UX design internships.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✿</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Caveat:wght@600;700&family=DM+Mono:wght@500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="nav"><div class="wrap"><div class="bar">
+  <a class="logo" href="index.html"><span class="flower">✿</span> mai anh</a>
+  <nav aria-label="Main"><ul>
+    <li><a href="index.html#work">work</a></li>
+    <li><a href="about.html">about</a></li>
+    <li class="hide-sm"><a href="#contact">contact</a></li>
+    <li><a class="cv" href="https://drive.google.com/uc?export=download&id=1RTILog3pNklxhvfqruQ2huKqkaCqZCOE">CV ↓</a></li>
+  </ul></nav>
+</div></div></header>
+<main>
+<section class="hero2">
+  <span class="spark k1 spin"><svg viewBox="0 0 100 100"><path d="M50 2C54 36 64 46 98 50C64 54 54 64 50 98C46 64 36 54 2 50C36 46 46 36 50 2Z" fill="#F5C46B" stroke="#231b3a" stroke-width="5" stroke-linejoin="round"/></svg></span>
+  <span class="spark k2 spin"><svg viewBox="0 0 100 100"><path d="M50 2C54 36 64 46 98 50C64 54 54 64 50 98C46 64 36 54 2 50C36 46 46 36 50 2Z" fill="#90DCCA" stroke="#231b3a" stroke-width="5" stroke-linejoin="round"/></svg></span>
+  <span class="spark k3 spin"><svg viewBox="0 0 100 100"><path d="M50 2C54 36 64 46 98 50C64 54 54 64 50 98C46 64 36 54 2 50C36 46 46 36 50 2Z" fill="#E65747" stroke="#231b3a" stroke-width="5" stroke-linejoin="round"/></svg></span>
+  <span class="spark k4 spin"><svg viewBox="0 0 100 100"><path d="M50 2C54 36 64 46 98 50C64 54 54 64 50 98C46 64 36 54 2 50C36 46 46 36 50 2Z" fill="#FAEB95" stroke="#231b3a" stroke-width="5" stroke-linejoin="round"/></svg></span>
+  <figure class="photo p3"><div class="ph"><span>your photo</span><img data-optional src="img/me-3.jpg" alt="Mai Anh"></div><figcaption>this is also<br>mai anh</figcaption></figure>
+  <figure class="photo p4"><div class="ph"><span>your video</span><video data-optional-video autoplay muted loop playsinline preload="metadata" aria-label="off duty"><source src="img/me-4.mp4" type="video/mp4"></video></div><figcaption>off duty</figcaption></figure>
+  <span class="sticker s1">✨ open to internships</span>
+  <span class="sticker s2">🛍️ ex e-commerce</span>
+  <div class="note" aria-hidden="true"><span>cutest team ever!</span><svg viewBox="0 0 120 70"><path d="M6 58 C 30 62, 70 50, 104 14" fill="none" stroke="#231b3a" stroke-width="3" stroke-linecap="round"/><path d="M88 14 L106 11 L103 29" fill="none" stroke="#231b3a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <div class="nametag"><b>HELLO I’M</b><i>curious</i></div>
+  <div class="center">
+    <span class="welcome">welcome to</span>
+    <h1><span class="name">Mai Anh’s</span><span class="pf">Portfolio</span></h1>
+    <p class="sub">UX designer based in The Hague, Netherlands. Before UX, I spent <span class="hl">2+ years as an e-commerce merchandiser</span> for a beauty brand, watching how small details change what people buy. Now I bring that curiosity to <span class="hl mint">UX research and prototyping</span>.</p>
+    <div class="cta"><a class="btn coral" href="#work">See the work ↓</a><a class="btn mint" href="#contact">Say hi ✿</a></div>
+  </div>
+  <div class="photo-row"><figure class="photo p1"><div class="ph"><span>your photo</span><img data-optional src="img/me-1.jpg" alt="Mai Anh"></div><figcaption>this is mai anh</figcaption></figure><figure class="photo p2"><div class="ph"><span>your photo</span><img data-optional src="img/me-2.jpg" alt="Mai Anh"></div><figcaption>📍 ho chi minh city</figcaption></figure></div>
+</section>
+
+<section class="sec" id="work" style="padding-top:40px"><div class="wrap">
+  <h2 class="sec-title reveal">my <span class="squiggle">projects</span> & case studies</h2>
+  <p class="sec-sub reveal">Click a card to open the full story.</p>
+  <div class="filters reveal" role="group" aria-label="Filter projects">
+    <button data-f="all" aria-pressed="true">All</button>
+    <button data-f="client" aria-pressed="false">Client projects</button>
+    <button data-f="course" aria-pressed="false">Course projects</button>
+  </div>
+  <div class="cards">
+<a class="card reveal featured" href="stamps.html" data-type="client" style="--c:var(--coral)">
+  <div class="cover"><video autoplay muted loop playsinline preload="metadata" poster="img/stamps-cover.webp" aria-label="The Stamps app in use: check in, session, stamp added, home, my network, leaderboard and voucher"><source src="img/stamps-demo.mp4" type="video/mp4"></video><span class="num">01</span><span class="peek">→</span></div>
+  <div class="body"><span class="featured-label">✿ newest project</span><h3>Stamps</h3><p>A stamp card that makes working outside a habit, for Living Lab Binckhaven.</p><div class="tags"><span class="tag">Client project</span><span class="tag">Behavioural change</span><span class="tag">Gamification</span><span class="tag">App + NFC</span></div></div>
+</a>
+<a class="card reveal featured" href="cabfab.html" data-type="client" style="--c:var(--sun)">
+  <div class="cover"><video autoplay muted loop playsinline preload="metadata" poster="img/cabfab-cover.webp" aria-label="Walking the Discover CabFab route: entrance, central map, floor signs, info points and interactive zones"><source src="img/cabfab-demo.mp4" type="video/mp4"></video><span class="num">02</span><span class="peek">→</span></div>
+  <div class="body"><span class="featured-label">★ featured project</span><h3>Discover CabFab</h3><p>A factory’s hidden history, found on the way. Physical wayfinding for a creative campus.</p><div class="tags"><span class="tag">Client project</span><span class="tag">Spatial design</span><span class="tag">Team of 5</span></div></div>
+</a>
+<a class="card reveal" href="miles.html" data-type="client" style="--c:var(--mint)">
+  <div class="cover"><video autoplay muted loop playsinline preload="metadata" poster="img/miles-cover.webp" aria-label="The Miles app in use: onboarding, Gentle Mode, rest timer, help message, log energy and Set Boundary"><source src="img/miles-demo.mp4" type="video/mp4"></video><span class="num">03</span><span class="peek">→</span></div>
+  <div class="body"><h3>Miles</h3><p>Calm, low-effort support for people recovering from Long COVID.</p><div class="tags"><span class="tag">Client project</span><span class="tag">User research</span><span class="tag">Health</span></div></div>
+</a>
+<a class="card reveal" href="bespoke.html" data-type="course" style="--c:var(--coral-soft)">
+  <div class="cover"><video autoplay muted loop playsinline preload="metadata" poster="img/kira-cover.webp" aria-label="Kira’s gift in use: message, Wrapped recap, challenges and the final gift"><source src="img/kira-demo.mp4" type="video/mp4"></video><span class="num">04</span><span class="peek">→</span></div>
+  <div class="body"><h3>Bespoke Design</h3><p>A Wrapped-style New Year’s gift made for one person: my classmate Kira.</p><div class="tags"><span class="tag">Course project</span><span class="tag">Experience design</span><span class="tag">Gift</span></div></div>
+</a>
+<a class="card reveal" href="dutch-shop.html" data-type="course" style="--c:var(--butter)">
+  <div class="cover"><video autoplay muted loop playsinline preload="metadata" poster="img/dutch-cover.webp" aria-label="Before and after: the original Dutch Shop, then the Holland Huis homepage, product, cart, sign-in, checkout and confirmation"><source src="img/dutch-demo.mp4" type="video/mp4"></video><span class="num">05</span><span class="peek">→</span></div>
+  <div class="body"><h3>Dutch Shop Redesign</h3><p>Fixing a cluttered webshop with interaction design patterns.</p><div class="tags"><span class="tag">Course project</span><span class="tag">Interaction design</span><span class="tag">E-commerce</span></div></div>
+</a>
+<a class="card reveal" href="gift-diary.html" data-type="course" style="--c:var(--mint-soft)">
+  <div class="cover"><video autoplay muted loop playsinline preload="metadata" poster="img/gift-cover-v.webp" aria-label="Gift Diary webzine: home, gifts and letters pages"><source src="img/gift-demo.mp4" type="video/mp4"></video><span class="num">06</span><span class="peek">→</span></div>
+  <div class="body"><h3>Gift Diary</h3><p>A hand-coded webzine about the gifts and letters that stayed with me.</p><div class="tags"><span class="tag">Course project</span><span class="tag">HTML/CSS</span><span class="tag">Storytelling</span></div></div>
+</a>
+  </div>
+</div></section>
+
+<section class="sec" id="skills" style="padding-top:0"><div class="wrap">
+  <h2 class="sec-title reveal" style="text-align:center">what I do in UX</h2>
+  <div class="skills reveal">
+    <div class="pills" role="group" aria-label="Skills"><button class="pill" data-skill="0" aria-pressed="false" style="--pc:var(--mint)">User research</button><button class="pill" data-skill="1" aria-pressed="false" style="--pc:var(--sun)">Concept development</button><button class="pill" data-skill="2" aria-pressed="false" style="--pc:var(--coral-soft)">Prototyping</button><button class="pill" data-skill="3" aria-pressed="false" style="--pc:var(--butter)">Usability testing</button><button class="pill" data-skill="4" aria-pressed="false" style="--pc:var(--sun)">Business sense</button><button class="pill" data-skill="5" aria-pressed="false" style="--pc:var(--mint)">AI fluency</button></div>
+    <div class="skill-info" aria-live="polite">
+      <p class="idle"><b>Hover a skill</b>to see what it looks like in my work</p>
+      <div class="skill-panel" data-skill="0" hidden><p>I go where people are and listen first: online interviews so people with Long COVID could talk from home, informal chats with busy tenants, card sorting and affinity mapping to find patterns.</p><div class="refs"><a href="miles.html" style="--dot:var(--mint)"><i></i>Miles ↗</a><a href="cabfab.html" style="--dot:var(--sun)"><i></i>Discover CabFab ↗</a></div></div><div class="skill-panel" data-skill="1" hidden><p>How Might We questions, brainstorms and scoring ideas against criteria, then a storyboard so everyone can see the idea before it’s built.</p><div class="refs"><a href="stamps.html" style="--dot:var(--coral)"><i></i>Stamps ↗</a><a href="cabfab.html" style="--dot:var(--sun)"><i></i>Discover CabFab ↗</a><a href="bespoke.html" style="--dot:var(--coral-soft)"><i></i>Bespoke Design ↗</a></div></div><div class="skill-panel" data-skill="2" hidden><p>Whatever fidelity answers the question fastest: paper, a scale model, clickable Figma, or hand-coded HTML & CSS.</p><div class="refs"><a href="bespoke.html" style="--dot:var(--coral-soft)"><i></i>Bespoke Design ↗</a><a href="dutch-shop.html" style="--dot:var(--butter)"><i></i>Dutch Shop ↗</a><a href="gift-diary.html" style="--dot:var(--mint-soft)"><i></i>Gift Diary ↗</a></div></div><div class="skill-panel" data-skill="3" hidden><p>Small, frequent tests with an “I like / I wish / What if” debrief. Then I fix what people stumbled on: labels, hierarchy and flow.</p><div class="refs"><a href="miles.html" style="--dot:var(--mint)"><i></i>Miles ↗</a><a href="stamps.html" style="--dot:var(--coral)"><i></i>Stamps ↗</a><a href="cabfab.html" style="--dot:var(--sun)"><i></i>Discover CabFab ↗</a></div></div><div class="skill-panel" data-skill="4" hidden><p>2+ years as an e-commerce merchandiser for a beauty brand taught me how small interface details change what people buy.</p><div class="refs"><a href="about.html" style="--dot:var(--coral)"><i></i>More about me ↗</a></div></div><div class="skill-panel" data-skill="5" hidden><p>I use Claude and Gemini to prototype faster and to code ideas I can put in front of people. I still check every output against what users actually told me.</p><div class="refs"><a href="miles.html" style="--dot:var(--mint)"><i></i>Miles ↗</a><a href="index.html" style="--dot:var(--coral)"><i></i>This website ✿ ↗</a></div></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="toolbox" style="padding-top:0"><div class="wrap toolbox reveal">
+  <h2>Toolbox</h2>
+  <div class="tool-cols"><div><h3>Design</h3><div class="tool"><span class="ic"><svg viewBox="0 0 24 36"><circle cx="18" cy="18" r="6" fill="#1abcfe"/><path d="M6 36a6 6 0 0 0 6-6v-6H6a6 6 0 0 0 0 12z" fill="#0acf83"/><path d="M0 18a6 6 0 0 1 6-6h6v12H6a6 6 0 0 1-6-6z" fill="#a259ff"/><path d="M0 6a6 6 0 0 1 6-6h6v12H6A6 6 0 0 1 0 6z" fill="#f24e1e"/><path d="M12 0h6a6 6 0 0 1 0 12h-6z" fill="#ff7262"/></svg></span><span>Figma</span></div><div class="tool"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#00c4cc"/><text x="12" y="17" font-family="Georgia,serif" font-style="italic" font-size="15" text-anchor="middle" fill="#fff">C</text></svg></span><span>Canva</span></div></div><div><h3>Research</h3><div class="tool"><span class="ic"><svg viewBox="0 0 24 24"><rect width="24" height="24" rx="6" fill="#ffd02f"/><path d="M7 6l3 12M11 6l3 12M15 6l3 12" stroke="#050038" stroke-width="2.4" stroke-linecap="round"/></svg></span><span>Miro</span></div><div class="tool"><span class="ic"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="4" fill="#fff" stroke="#111" stroke-width="2"/><path d="M8 17V7l8 10V7" fill="none" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/></svg></span><span>Notion</span></div></div><div><h3>AI</h3><div class="tool"><span class="ic"><svg viewBox="0 0 24 24"><g stroke="#d97757" stroke-width="2.4" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5L5 19M8 2.8l8 18.4M2.8 16l18.4-8"/></g></svg></span><span>Claude<small>code & prototypes</small></span></div><div class="tool"><span class="ic"><svg viewBox="0 0 24 24"><defs><linearGradient id="gm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f8cf7"/><stop offset=".6" stop-color="#9b72f2"/><stop offset="1" stop-color="#e8707a"/></linearGradient></defs><path d="M12 1c1 6 5 10 11 11-6 1-10 5-11 11-1-6-5-10-11-11 6-1 10-5 11-11z" fill="url(#gm)"/></svg></span><span>Gemini<small>ideas & images</small></span></div></div><div><h3>Build</h3><div class="tool"><span class="ic"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16" fill="none" stroke="#E65747" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>HTML & CSS</span></div><div class="tool"><span class="ic"><svg viewBox="0 0 24 24"><path fill="#111" d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg></span><span>GitHub Pages</span></div></div></div>
+</div></section>
+</main>
+<section class="sec" id="contact"><div class="wrap">
+  <div class="contact reveal">
+    <span class="flower f1" aria-hidden="true">✿</span><svg class="deco-svg cup" viewBox="0 0 100 100" aria-hidden="true" fill="#231b3a"><path class="steam" d="M36 6c-6 6 6 10 0 18M52 6c-6 6 6 10 0 18M68 6c-6 6 6 10 0 18" fill="none" stroke="#231b3a" stroke-width="6" stroke-linecap="round"/><path d="M16 34h66v26c0 18-14 30-31 30h-4C30 90 16 78 16 60z"/><path d="M80 42h4a13 13 0 0 1 0 26h-6v-9h6a4 4 0 0 0 0-8h-4z"/></svg><svg class="deco-svg chat" viewBox="0 0 100 100" aria-hidden="true"><path d="M14 14h72a10 10 0 0 1 10 10v42a10 10 0 0 1-10 10H46L26 94V76H14A10 10 0 0 1 4 66V24a10 10 0 0 1 10-10z" fill="#231b3a"/><circle class="dot" cx="30" cy="45" r="7" fill="#E65747"/><circle class="dot" cx="50" cy="45" r="7" fill="#E65747"/><circle class="dot" cx="70" cy="45" r="7" fill="#E65747"/></svg>
+    <h2>made it to the end?<br>let’s chat!</h2>
+    <p>I’m looking for a UX design internship with a team I can learn from and real projects to work on.</p>
+    <div class="row">
+      <button class="btn sun" data-copy-email>✉️ Copy my email</button>
+      <a class="btn" href="https://www.linkedin.com/in/nguyendomaianh/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="btn" href="https://drive.google.com/uc?export=download&id=1RTILog3pNklxhvfqruQ2huKqkaCqZCOE">Download CV ↓</a>
+    </div>
+  </div>
+</div></section>
+<div class="wrap"><footer class="foot">
+  <span>© <span data-year>2026</span> Mai Anh Nguyen · made with ✿ in The Hague</span>
+  <nav><a href="index.html#work">work</a><a href="about.html">about</a><a href="mailto:maianhnguyendo1608@gmail.com">email</a><a href="https://www.linkedin.com/in/nguyendomaianh/" target="_blank" rel="noopener">linkedin</a></nav>
+</footer></div>
+<script src="js/main.js"></script>
+</body>
+</html>
