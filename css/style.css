@@ -748,3 +748,31 @@ figcaption{margin-top:10px;line-height:1.35}
 .tp-imgs img{width:100%;height:170px;object-fit:contain;background:#fff;border:2px solid var(--ink);border-radius:12px;padding:6px}
 .tp-arrow{font:400 34px/1 var(--display)}
 @media (max-width:720px){.tp-evo{grid-template-columns:1fr}.tp-arrow{transform:rotate(90deg);justify-self:center}}
+/* tidy line breaks in big statements */
+.block .content .key,.cs-hero h1,.sec-title{text-wrap:balance}
+.block .content .key{max-width:30em}
+.block .content .key em{-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.block .content p,.block .content li{text-wrap:pretty}
+@media (min-width:900px){.block .content .key em{white-space:nowrap}}
+.contact .env{width:58px;bottom:26px;left:7%;--rot:-8deg;animation-delay:-1.2s;animation-duration:7.5s}
+.contact .env .heart{transform-box:fill-box;transform-origin:center;animation:heartbeat 2.2s ease-in-out infinite}
+@keyframes heartbeat{0%,100%{transform:scale(1)}15%{transform:scale(1.18)}30%{transform:scale(1)}}
+@media (max-width:700px){.contact .env{width:36px;bottom:12px;left:5%}}
+.nametag i{white-space:nowrap}
+.try-steps{margin:12px 0 0;padding-left:1.4em}
+.try-steps li{margin:10px 0;line-height:1.6}
+.try-steps code{font:600 15px/1 var(--mono);background:var(--butter);border:2px solid var(--ink);border-radius:8px;padding:3px 8px;user-select:all}
+/* Stamps: expo scrapbook board */
+.expo-board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:200px;grid-auto-flow:dense;gap:14px}
+.expo-board .ex{position:relative;margin:0;border:2px solid var(--ink);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);background:#fff;transition:transform .25s}
+.expo-board .ex:nth-child(3n+1){transform:rotate(-.8deg)}.expo-board .ex:nth-child(3n+2){transform:rotate(.7deg)}
+.expo-board .ex:hover{transform:rotate(0) scale(1.02);z-index:2}
+.expo-board .ex img{width:100%;height:100%;object-fit:cover;display:block}
+.expo-board .w2{grid-column:span 2}.expo-board .t2{grid-row:span 2}
+.expo-board .ex-tag{position:absolute;left:12px;bottom:12px;font:700 18px/1 var(--hand);background:var(--butter);border:2px solid var(--ink);border-radius:99px;padding:6px 12px;transform:rotate(-3deg);box-shadow:2px 2px 0 var(--ink)}
+
+@media (max-width:720px){.expo-board{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:160px;gap:10px}}
+/* expo board: lighter look */
+.expo-board .ex{border:0;box-shadow:none;border-radius:14px;background:transparent}
+.expo-board .ex:hover{transform:rotate(0) scale(1.015)}
+.expo-board .ex-tag{border:0;box-shadow:none;padding:6px 12px}
